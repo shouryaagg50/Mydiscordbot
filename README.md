@@ -1,2 +1,2 @@
 # Mydiscordbot
-Created with kodari.ai
+Created by me :)
